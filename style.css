@@ -457,8 +457,8 @@ color:#fff;
 
 }
 
-@media(max-width:768px) .h2 {
-    font-size: 38px;
+@media(max-width:768px)  {
+    font-size : 38px;
 }
 
 .subtitle1 {
