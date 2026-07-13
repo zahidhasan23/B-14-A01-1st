@@ -50,3 +50,58 @@ nav button {
     color: #093cb4;
 }
 /* navbae end  */
+
+/* -----Hero --- */
+.hero {
+    height: 700px;
+    background-image: url("banner.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.DIv-hero {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: .55;
+}
+.hero-content {
+    position: relative;
+    color: white;
+    width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    margin-bottom: 30px;
+}
+
+.hero-content span {
+    font-style: italic;
+    color: #2563EB;
+}
+
+.hero-content p {
+    font-size: 24px;
+    margin-bottom: 50px;
+}
+.hero-content button:hover{
+    background-color: #0F172A;
+}
+.hero-content button {
+    background: #2563EB;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 18px 45px;
+    font-size: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+/* -----Hero end --- */
